@@ -2,7 +2,7 @@
 
 The project is successfully deployed and accessible online.
 
-Live Website: "Open Underground Mapping Pipeline" (PASTE_YOUR_RENDER_URL_HERE)
+Live Website: "Open Underground Mapping Pipeline" https://underground-mapping-7o27.onrender.com
 
 🚀 Technologies Used
 
